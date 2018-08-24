@@ -1,6 +1,6 @@
 ### lmsCliNode
 
-The **lmsCliNode** script provides a dynamic node iterator for cli parameter nodes.
+The **lmsCliNode** script provides a dynamic node iterator for cli information nodes.
 ____  
 **Contents**  
 
