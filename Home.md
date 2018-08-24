@@ -1,4 +1,4 @@
-## [JayWheeler/lms-bash](https://github.com/JayWheeler/lms-bash)  
+### [JayWheeler/lms-bash](https://github.com/JayWheeler/lms-bash)  
 
 The [Linux Management Scripts for Bash](https://github.com/JayWheeler/lms-bash) is a collection of inter-dependent scripts designed to make writing simple _bash_ scripts easier by providing a common code-base.
 
@@ -24,6 +24,5 @@ ____
 
   - [EarthWalk Software Wiki](https://github.com/EarthWalkSoftware/earthwalksoftware.github.io/wiki)  
 ____  
-
 
 
