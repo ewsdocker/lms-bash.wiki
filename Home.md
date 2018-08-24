@@ -13,8 +13,6 @@ ____
 The following wiki pages are available:  
 
   - [lms-bash](https://github.com/ewsdocker/lms-bash/wiki/lms-bash) - An overview of the **lms-bash** libraries.  
-  - [Version Tags](https://github.com/ewsdocker/lms-bash/wiki/VersionTags) - Understanding the _Version Tags_.  
-  - [Docker Image](https://hub.docker.com/r/ewsdocker/lms-bash/) - Pre-built docker images.  
   - [GitHub](https://github.com/ewsdocker/lms-bash) - Source for **lms-bash** libraries.  
   - [lms-bash Web Page](https://ewsdocker.github.io/lms-bash/) - **lms-bash** web pages.  
 
