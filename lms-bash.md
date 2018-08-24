@@ -1,14 +1,13 @@
-# JayWheeler/lms-bash
+## ewsdocker/lms-bash:0.1.2
 
-## An Overview
+**An Overview**  
+____  
+**Library Layout**  
+
+- **Development Directories**  
 
 
-____
-### Library Layout
-
-- **Development Directories**
-____
-<table>
+<table border=1>
   <thead>
     <tr>
       <th>Contents</th>
@@ -18,19 +17,19 @@ ____
   </thead>
   <tbody>
     <tr>
-      <td>Configuration/Data</td>
-      <td>/bash-root/${LMS_VERS}/etc</td>
-      <td>/bash-etc/${LMS_VERS}</td>
+      <td>&nbsp;Configuration/Data&nbsp;</td>
+      <td>&nbsp;/bash-root/${LMS_VERS}/etc&nbsp;</td>
+      <td>&nbsp;/bash-etc/${LMS_VERS}&nbsp;</td>
     </tr>
     <tr>
-      <td>Library scripts</td>
-      <td>/bash-root/${LMS_VERS}/lib</td>
-      <td>/bash-lib/${LMS_VERS}</td>
+      <td>&nbsp;Library scripts&nbsp;</td>
+      <td>&nbsp;/bash-root/${LMS_VERS}/lib&nbsp;</td>
+      <td>&nbsp;/bash-lib/${LMS_VERS}&nbsp;</td>
     </tr>
     <tr>
-      <td>Application Scripts</td>
-      <td>/bash-root/${LMS_VERS}/share</td>
-      <td>/bash-share/${LMS_VERS}</td>
+      <td>&nbsp;Application Scripts&nbsp;</td>
+      <td>&nbsp;/bash-root/${LMS_VERS}/share&nbsp;</td>
+      <td>&nbsp;/bash-share/${LMS_VERS}&nbsp;</td>
     </tr>
   </tbody>
 </table>  

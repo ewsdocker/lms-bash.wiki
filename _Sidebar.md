@@ -1,10 +1,7 @@
 [Home](https://github.com/ewsdocker/lms-bash/wiki)  
 ____
 [lms-bash](https://github.com/ewsdocker/lms-bash/wiki/lms-bash/)  
-[Version Tags](https://github.com/ewsdocker/lms-bash/wiki/VersionTags)  
-[GitHub Source](https://github.com/ewsdocker/lms-bash)  
-[Web Page](https://ewsdocker.github.io/lms-bash/)  
-____  
+  
 [Library Dictionary](https://github.com/ewsdocker/lms-bash/wiki/LibDict)  
 - [lmsCli](https://github.com/ewsdocker/lms-bash/wiki/lmsCli)  
 - [lmsCliNode](https://github.com/ewsdocker/lms-bash/wiki/lmsCliNode)  
@@ -17,3 +14,7 @@ ____
 - [lmsUtilities](https://github.com/ewsdocker/lms-bash/wiki/lmsUtilities)  
 
 ____  
+
+[GitHub Source](https://github.com/ewsdocker/lms-bash)  
+
+[License](https://github.com/ewsdocker/lms-bash/wiki/License)  
