@@ -4,20 +4,26 @@ The **lmsUId** script contains functions to generate unique identifiers.
 ____  
 **Contents**  
 
-<ul>
+<dl>
 
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsUIdDelete">lmsUIdDelete</a> - Delete an unique identifier.</li>
+  <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsUIdDelete">lmsUIdDelete</a></dt>
+   <dd>Delete an unique identifier.</dd>  
 
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsUIdExists">lmsUIdExists</a> - Check if the identifier is in the table of unique values.</li>
+  <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsUIdExists">lmsUIdExists</a></dt>
+   <dd>Check if the identifier is in the table of unique values.</dd>  
 
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsUIdGenerate">lmsUIdGenerate</a> - Generate an unique identifier of specified length.</li>
+  <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsUIdGenerate">lmsUIdGenerate</a></dt>
+   <dd>Generate an unique identifier of specified length.</dd>  
 
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsUIdGetIndex">lmsUIdGetIndex</a> - Get the index of an unique identifier.</li>
+  <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsUIdGetIndex">lmsUIdGetIndex</a></dt>
+   <dd>Get the index of an unique identifier.</dd>  
 
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsUIdRegister">lmsUIdRegister</a> - Register an unique identifier.</li>
+  <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsUIdRegister">lmsUIdRegister</a></dt>
+   <dd>Register an unique identifier.</dd>  
 
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsUIdUnique">lmsUIdUnique</a> - Generate an unique identifier of specified length.</li>
+  <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsUIdUnique">lmsUIdUnique</a></dt>
+   <dd>Generate an unique identifier of specified length.</dd>  
 
-</ul>  
+</dl>  
 
 ____  
