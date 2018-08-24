@@ -5,6 +5,9 @@ The **lmsStartup** script contains a single function, **lmsStartupInit**, to ass
 ____  
 **Contents**  
 
-- [lmsStartupInit](https://github.com/JayWheeler/lms-bash/wiki/lmsStartupInit) - assist in setting up the application for execution.  
+<dl>
+ <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsStartupInit">lmsStartupInit</a></dt>  
+  <dd>Assist in setting up the application for execution.</dd>
+</dl>  
 
 ____  

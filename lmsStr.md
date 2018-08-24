@@ -4,26 +4,35 @@ The **lmsStr** script contains functions to make redundant operations with simpl
 ____  
 **Contents**  
 
-<ul>
+<dl>
 
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsStrBold">lmsStrBold</a> - Make the provided string into a bold string.</li>
+  <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsStrBold">lmsStrBold</a></dt>
+   <dd>Make the provided string into a bold string.</dd>  
 
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsStrExplode">lmsStrExplode</a> - Explodes a string into an array of lines split at the specified seperator.</li>
+  <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsStrExplode">lmsStrExplode</a></dt>
+   <dd>Explodes a string into an array of lines split at the specified seperator.</dd>  
 
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsStrIsInteger">lmsStrIsInteger</a> - Checks if a string contains ONLY numeric characters.</li>
+  <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsStrIsInteger">lmsStrIsInteger</a></dt>
+   <dd>Checks if a string contains ONLY numeric characters.</dd>  
 
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsStrSplit">lmsStrSplit</a> - Splits a string into name and value at the specified seperator character.</li>
+  <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsStrSplit">lmsStrSplit</a></dt>
+   <dd>Splits a string into name and value at the specified seperator character.</dd>  
 
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsStrToLower">lmsStrToLower</a> - Converts a string into all lower-case printable characters.</li>
+  <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsStrToLower">lmsStrToLower</a></dt>
+   <dd>Converts a string into all lower-case printable characters.</dd>  
 
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsStrToUpper">lmsStrToUpper</a> - Converts a string into all upper-case printable characters.</li>
+  <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsStrToUpper">lmsStrToUpper</a></dt>
+   <dd>Converts a string into all upper-case printable characters.</dd>  
 
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsStrTrim">lmsStrTrim</a> - Trim leading and trailing blanks.</li>
+  <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsStrTrim">lmsStrTrim</a></dt>
+   <dd>Trim leading and trailing blanks.</dd>  
 
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsStrTrimBetween">lmsStrTrimBetween</a> - Trim leading chars and trailing chars from string.</li>
+  <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsStrTrimBetween">lmsStrTrimBetween</a></dt>
+   <dd>Trim leading chars and trailing chars from string.</dd>  
 
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsStrUnquote">lmsStrUnquote</a> - Remove leading and trailing quotes.</li>
+  <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsStrUnquote">lmsStrUnquote</a></dt>
+   <dd>Remove leading and trailing quotes.</dd>  
 
-</ul>  
+</dl>  
 
 ____  
