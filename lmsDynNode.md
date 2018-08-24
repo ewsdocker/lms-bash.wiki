@@ -4,53 +4,75 @@ The **lmsDynNode** script contains functions to implement and support dynamic ar
 ____  
 **Contents**  
 
-<ul>
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynnCount">lmsDynnCount</a> - Get the number of items in the array being iterated.</li>
+<dl>
+  <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsDynnCount">lmsDynnCount</a></dt>
+   <dd>Get the number of items in the array being iterated.</dd>  
 
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynnCurrent">lmsDynnCurrent</a> - Return the current iterator index.</li>
+  <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsDynnCurrent">lmsDynnCurrent</a></dt>
+   <dd>Return the current iterator index.</dd>  
 
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynnDestruct">lmsDynnDestruct</a> - Delete the iteration arrays of the array being iterated.</li>
+  <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsDynnDestruct">lmsDynnDestruct</a></dt>
+   <dd>Delete the iteration arrays of the array being iterated.</dd>  
 
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynnGet">lmsDynnGet</a> - Get the specified dynaNode field value.</li>
+  <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsDynnGet">lmsDynnGet</a></dt>
+   <dd>Get the specified dynaNode field value.</dd>  
 
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynnInit">lmsDynnInit</a> - Initialize/Reset the specified dynaNode.</li>
+  <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsDynnInit">lmsDynnInit</a></dt>
+   <dd>Initialize/Reset the specified dynaNode.</dd>  
 
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynnKey">lmsDynnKey</a> - Return the current iterator key.</li>
+  <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsDynnKey">lmsDynnKey</a></dt>
+   <dd>Return the current iterator key.</dd>  
 
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynnMap">lmsDynnMap</a> - Map the iterator index and return the indexed value.</li>
+  <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsDynnMap">lmsDynnMap</a></dt>
+   <dd>Map the iterator index and return the indexed value.</dd>  
 
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynnNew">lmsDynnNew</a> - Create the node.</li>
+  <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsDynnNew">lmsDynnNew</a></dt>
+   <dd>Create the node.</dd>  
 
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynnNext">lmsDynnNext</a> - Move the iterator to the next key.</li>
+  <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsDynnNext">lmsDynnNext</a></dt>
+   <dd>Move the iterator to the next key.</dd>  
 
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynnReload">lmsDynnReload</a> - Reload the specified dynaNode.</li>
+  <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsDynnReload">lmsDynnReload</a></dt>
+   <dd>Reload the specified dynaNode.</dd>  
 
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynnReset">lmsDynnReset</a> - Sets lmsdyna_dirty flag to force currentArray reload.</li>
+  <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsDynnReset">lmsDynnReset</a></dt>
+   <dd>Sets lmsdyna_dirty flag to force currentArray reload.</dd>  
 
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynnSet">lmsDynnSet</a> - Set the specified dynaNode field.</li>
+  <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsDynnSet">lmsDynnSet</a></dt>
+   <dd>Set the specified dynaNode field.</dd>  
 
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynnToStr">lmsDynnToStr</a> - Create a printable string representation of the node arrays.</li>
+  <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsDynnToStr">lmsDynnToStr</a></dt>
+   <dd>Create a printable string representation of the node arrays.</dd>  
   
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynnValid">lmsDynnValid</a> - Return true if the iterator index is valid.</li>
+  <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsDynnValid">lmsDynnValid</a></dt>
+   <dd>Return true if the iterator index is valid.</dd>  
 
 <hr>
 
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynn_Destruct">lmsDynn_Destruct</a> - Delete the iteration arrays of currentArray.</li>
+  <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsDynn_Destruct">lmsDynn_Destruct</a></dt>
+   <dd>Delete the iteration arrays of currentArray.</dd>  
 
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynn_Get">lmsDynn_Get</a> - Get the specified dynaNode field value from currentArray.</li>
+  <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsDynn_Get">lmsDynn_Get</a></dt>
+   <dd>Get the specified dynaNode field value from currentArray.</dd>  
 
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynn_GetElement">lmsDynn_GetElement</a> - Returns the current Key and Value.</li>
+  <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsDynn_GetElement">lmsDynn_GetElement</a></dt>
+   <dd>Returns the current Key and Value.</dd>  
 
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynn_NoRemap">lmsDynn_NoRemap</a> - Reload the dynaNode variables, don't reset validity flag.</li>
+  <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsDynn_NoRemap">lmsDynn_NoRemap</a></dt>
+   <dd>Reload the dynaNode variables, don't reset validity flag.</dd>  
 
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynn_Reload">lmsDynn_Reload</a> - Reload the dynaNode variables, reset validity flag.</li>
+  <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsDynn_Reload">lmsDynn_Reload</a></dt>
+   <dd>Reload the dynaNode variables, reset validity flag.</dd>  
 
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynn_Remap">lmsDynn_Remap</a> - Recreate the global dynaNode variables and arrays.</li>
+  <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsDynn_Remap">lmsDynn_Remap</a></dt>
+   <dd>Recreate the global dynaNode variables and arrays.</dd>  
 
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynn_Set">lmsDynn_Set</a> - Set the specified dynaNode field in currentArray.</li>
+  <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsDynn_Set">lmsDynn_Set</a></dt>
+   <dd>Set the specified dynaNode field in currentArray.</dd>  
 
-  <li><a href="https://github.com/JayWheeler/lms-bash/wiki/lmsDynn_Valid">lmsDynn_Valid</a> - Return 1 if the CURRENT iterator index is valid.</li>
+  <dt><a href="https://github.com/ewsdocker/lms-bash/wiki/lmsDynn_Valid">lmsDynn_Valid</a></dt>
+   <dd>Return 1 if the CURRENT iterator index is valid.</dd>  
 
-</ul>  
+</dl>  
 
 ____  
