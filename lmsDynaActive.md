@@ -13,7 +13,7 @@ ____
     lmsDynaActive count  
 
 <ul>
-  Location to put the number of active iterators.
+  Location to put the number of active arrays.
 </ul>  
   
 ____  
@@ -23,7 +23,7 @@ ____
 <ul>
   <dl>
     <dt>count</dt>
-      <dd>Location to put the number of active iterators.</dd>
+      <dd>Location to put the number of active arrays.</dd>
   </dl>
 </ul>  
 
