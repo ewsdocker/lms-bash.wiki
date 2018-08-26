@@ -54,7 +54,7 @@ ____
      }
 
 
-The script above will create a global integer variable name counter and initialized to a value 22.  
+The script above will create a global integer variable name _counter_, initialized to a value _22_.  
 
 ____  
 

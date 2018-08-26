@@ -64,7 +64,5 @@ The script above will output (without the quotes):
 
     "a string with enclosed blanks"
 
-The script above will add the index "name" with the value "mary" to the input parameter table.  
-
 ____  
 
